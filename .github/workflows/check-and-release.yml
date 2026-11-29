@@ -1,0 +1,27 @@
+# Every push: check that nothing private is in the repository and that the downloads build.
+# Every tag vX.Y.Z: the same, then a GitHub release with the two downloads attached.
+name: check-and-release
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Public check
+        run: bash tools/check_public.sh
+      - name: Build the downloads
+        run: bash tools/build.sh
+      - name: Release (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" dist/jobilates_v${V}.md dist/jobilates-skill-claude_v${V}.zip dist/jobilates-skill-gemini_v${V}.zip \
+            --title "Jobilates $GITHUB_REF_NAME" --notes "See CHANGELOG.md. Claude: jobilates-skill-claude_v${V}.zip. Gemini app: jobilates-skill-gemini_v${V}.zip. ChatGPT and any other AI app: jobilates_v${V}.md."

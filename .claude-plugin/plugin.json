@@ -1,0 +1,11 @@
+{
+  "name": "jobilates",
+  "displayName": "Jobilates",
+  "version": "0.2.0",
+  "description": "Free job search coach: an interview about your work, a master profile, a score card for every job ad you paste, and a CV and cover letter for the jobs you pick, built from what you said and checked in a new chat.",
+  "author": {"name": "NexYn", "url": "https://nexyn-ai.com"},
+  "homepage": "https://github.com/nexyn-ai/jobilates",
+  "repository": "https://github.com/nexyn-ai/jobilates",
+  "license": "CC-BY-4.0",
+  "keywords": ["job-search", "cv", "resume", "cover-letter", "career", "interview"]
+}

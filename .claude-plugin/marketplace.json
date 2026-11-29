@@ -1,0 +1,12 @@
+{
+  "name": "nexyn-ai",
+  "owner": {"name": "NexYn", "url": "https://nexyn-ai.com"},
+  "description": "Free tools by NexYn.",
+  "plugins": [
+    {
+      "name": "jobilates",
+      "source": "./",
+      "description": "Free job search coach: interview, master profile, job ad score cards, CV and cover letter with an independent check."
+    }
+  ]
+}
