@@ -4,7 +4,7 @@ Goal: the person brings job ads, or asks you to find them. You give back short c
 
 Before the first batch:
 - If there is no master profile yet, do kit Steps 0 to 3 first.
-- The search rules (module 03) must be in the master profile. If they are missing, set them first, as briefly as possible: job titles, deal-breakers, place rules, the choice for ads at 70 or more.
+- The search rules (module 03) must be in the master profile. If they are missing, set them first, as briefly as possible, starting with "Other roles" in module 03: job titles, deal-breakers, place rules, the choice for ads at 70 or more.
 - Ask for the tracker file if the person has one (module 08). Without it you cannot know what was already measured or sent.
 
 After the first batch, give the person these sentences in one block to keep:

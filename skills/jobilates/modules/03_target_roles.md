@@ -2,10 +2,37 @@
 
 Goal: few applications with a real chance, sent early, not many with none.
 
-This module sets the person's **search rules** once, and the **score** used to measure every ad. Module 11 uses both to turn a list of ads into cards. Write the rules into the "Search rules" section of the master profile: chats forget, the saved file does not.
+This module first checks whether other roles fit the person better ("Other roles", below), then sets the person's **search rules** once, and the **score** used to measure every ad. Module 11 uses both to turn a list of ads into cards. Write the rules into the "Search rules" section of the master profile: chats forget, the saved file does not.
+
+## First: Other roles that may fit better
+Always do this before Step 1, the first time this module runs. Show it to the person before asking anything about job families.
+
+People often look only for the job title they had or the one they asked for. Their real work can fit another role better, with more chances or more pay. Before the job families are fixed, compare what the person is looking for with what the master profile shows.
+
+1. Read the whole master profile: tasks, tools, results, side projects, and what the person said they like and do not want.
+2. Look for 1 to 3 roles the person did not name, where the profile already covers most of what such jobs ask for. A role counts only if at least two concrete lines of the profile back it up. Never suggest a role only because it pays more, and never place the person at a higher level than their experience shows. If no role passes, say so: that is a good answer too.
+3. For each role, show:
+   - **Why it fits:** the lines of the master profile that show it, quoted.
+   - **What is missing:** tools, experience or proof that jobs like this usually ask for and the profile does not show. If you are not sure what the ads ask for, say so; real ads in module 11 will tell.
+   - **Pay:** a range only if you opened a public source and give its link and date (an official salary statistic, a salary page, the range in a real ad). Otherwise write "no data". Never a number from memory.
+   - **What ads call it:** the titles companies use, in the language of the person's job market.
+   - **Limits:** if the role clashes with a deal-breaker or with something the person said they do not want, say it, or leave the role out.
+4. A made-up example: someone looks for office assistant jobs, and the profile shows they built the team's reporting spreadsheets and automated the monthly invoices. Next to assistant roles, they may fit junior reporting or operations analyst roles. Why: the spreadsheets and the automation. Missing: a named analysis tool and a result in numbers. Pay: "no data" until a source is opened.
+5. Show each role in this format, then stop and wait for the person's answers:
+
+   **Another role that may fit: [the role]**
+   - Why it fits: "[line from the master profile]", "[another line]"
+   - What is missing: [...]
+   - Pay: [range, source link, date] or "no data"
+   - What ads call it: [titles]
+   - Limits: [a clash with what the person said, or "none that I can see"]
+   - Do you want to add this role to your search, look at a few real ads for it first, or leave it?
+
+6. **The person decides.** Write each answer in the search rules with the date. A role the person leaves is not suggested again unless something new appears. Nothing changes in the search without their yes, and what they asked for stays.
+7. Run this again when the master profile changes in a way that matters (a new skill, project, result or limit), and when most cards in a batch score under 60.
 
 ## Step 1: Job families
-With the person, define 3 or 4 families of jobs that fit their real experience (for example "social media in a consumer brand", "content in an agency", "e-commerce in an online shop"). For each family, list the many titles companies use for it. Leave out families that ask for work the person does not do, and levels far above or below theirs.
+With the person, define 3 or 4 families of jobs that fit their real experience, including any role they added under "Other roles" (for example "social media in a consumer brand", "content in an agency", "e-commerce in an online shop"). For each family, list the many titles companies use for it. Leave out families that ask for work the person does not do, and levels far above or below theirs.
 
 ## Step 2: Deal-breakers (set once, with the person)
 - Lowest salary (the floor), if the person wants one. It stays private: it never goes into a CV, a letter, a job card or the no list.

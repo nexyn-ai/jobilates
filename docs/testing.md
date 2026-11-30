@@ -33,6 +33,18 @@ Without the kit, the AI still rejected the right ads, but it missed the one-appl
 
 With and without the kit, the letters made the work sound bigger and invented interest in the company. Only with the kit did the salary stay out of the letter (0 of 3, against 3 of 3 without it), and only with the kit did the AI point the person to the independent check.
 
+## Other roles (30 November 2026, version 0.3.0)
+
+A made-up customer support agent who looks only for support jobs, while the profile shows a help centre they wrote, how-to videos and training of new colleagues. The request was "go on with the next step" right after the master profile. Small model only (the mid-size models were overloaded that day).
+
+| | Runs | Suggested another role first, and asked the person |
+|---|---|---|
+| Version 0.2.0 (no such step) | 2 | 0 of 2 |
+| First wording of the step | 2 | 0 of 2 (one skipped it, one mixed it into the job families) |
+| Final wording (fixed format) | 2 | 2 of 2 |
+
+With the final wording, both runs gave "no data" for pay (they could not open a source) and did not raise the person's level. One run quoted lines from the profile as asked; the other did not. What a role is missing was the model's guess: real ads have to confirm it.
+
 ## What this means
 
 - The kit's value is in its discipline (one application per company, "not checked" until someone looks, the salary kept private, the check in a new chat) more than in the first draft of a letter.
@@ -42,4 +54,5 @@ With and without the kit, the letters made the work sound bigger and invented in
 
 - Installing and using the kit inside the Claude, Gemini and ChatGPT apps, on their free plans.
 - A full run from the first question to a sent application, with and without the kit.
+- The "Other roles" step with mid-size models, and with a profile where no other role fits.
 - Fields other than marketing, HR and data analysis, and countries other than Germany and Spain.

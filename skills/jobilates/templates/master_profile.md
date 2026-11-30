@@ -17,6 +17,7 @@ Last updated: [date]
 - Search: [ask: public or quiet? MISSING until the person answers]
 
 ## Search rules (module 03; read before every batch of job cards)
+- Other roles suggested (module 03, "Other roles"): [role, date, why, the person's answer: add / look at ads first / leave]
 - Job families and the titles used for them: 
 - Deal-breakers (floor, work mode, language level, sectors, conflicts): [the floor is private: never in a CV, a letter or a card]
 - Place rules, first in general, then per company or country: 

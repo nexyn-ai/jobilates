@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 (2026-11-30): other roles that may fit better
+- New first part of module 03, "Other roles that may fit better": before the job families are fixed, the AI compares what the person is looking for with what the master profile shows, and suggests 1 to 3 roles the person did not name. For each: the profile lines that back it up, what is missing, pay only from a public source that was opened (with link and date, otherwise "no data"), the titles used in ads, and any clash with the person's limits. At least two concrete profile lines per role; never a higher level than the experience shows; never a role only for the pay. The person decides for each role (add it, look at real ads first, or leave it), and what they asked for stays. It runs again when the profile changes in a way that matters, or when most cards in a batch score under 60.
+- SKILL.md (step 4) and the master profile template (search rules) point to the new step.
+
 ## 0.2.0 (2026-11-29): first public version
 - New name: Jobilates, a NexYn product. Free, under CC BY 4.0.
 - Packaged as an Agent Skill (`skills/jobilates/SKILL.md`): it installs as a skill in Claude and in the Gemini app, as a plugin in Claude Code and as an extension in Gemini CLI. One file with the whole kit for ChatGPT and any other AI app.
